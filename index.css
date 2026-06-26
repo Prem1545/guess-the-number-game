@@ -1,0 +1,85 @@
+body{
+    margin:0;
+    text-align:center;
+}
+
+.sec{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(to bottom right,#d8f2f8,#f5d7a9);
+
+}
+
+p{
+    font-family:'Times New Roman', Times, serif;
+    font-size:40px;
+    color:#096c64;
+    font-weight:bold;
+}
+
+h1{
+    font-family:cursive;
+    color:#e65531;
+    text-shadow:1px 1px 5px #5be8ab;
+    margin:0;
+}
+
+h3{
+    font-family:"Caveat", cursive;
+    font-size:30px;
+    letter-spacing:2px;
+}
+
+.input-box{
+    margin:20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:10px;
+}
+
+button{
+    background:#d8f2f8;
+    border:2px solid #061823;
+    padding:10px 20px;
+    color:#980909;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    margin-left:0;
+}
+
+@media (max-width: 480px) {
+    .input-box{
+        flex-direction:column;
+        align-items:center;
+        gap:15px;
+    }
+    p{
+        margin:15px;
+    }
+    #attempts{
+        margin:10px;
+    }
+}
+
+button:hover{
+    background:#5be8ab;
+    transition:.3s;
+}
+
+input{
+    background:#d8f2f8;
+    border:2px solid #061823;
+    padding:10px 15px;
+    border-radius:10px;
+    font-weight:bold;
+    width:180px;
+}
+
+#restartBtn{
+    margin-top:20px;
+}

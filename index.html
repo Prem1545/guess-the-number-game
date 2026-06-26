@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number</title>
+    <link rel="stylesheet" href="index.css">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<section class="sec">
+
+    <p>Pick a Number from 0 - 100</p>
+
+    <h1>Guess The Number</h1>
+
+    <h3 id="attempts">Attempts Left : 5</h3>
+
+    <div class="input-box">
+        <input id="guessed" type="number" placeholder="Enter Number">
+        <button id="btn1" onclick="checknumber()">Guess</button>
+    </div>
+
+    <h3 id="result"></h3>
+
+    <button id="restartBtn" onclick="restartGame()" style="display:none;">
+        Restart Game
+    </button>
+
+</section>
+
+<script src="index.js"></script>
+
+</body>
+</html>
